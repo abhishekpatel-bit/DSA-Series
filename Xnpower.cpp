@@ -18,6 +18,7 @@ int pow(int x, int n) {
 }
 
 int main () {
+    
      cout << pow(3 , 3) << endl;
      return 0;
 }
