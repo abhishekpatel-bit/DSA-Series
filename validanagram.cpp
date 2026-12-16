@@ -8,6 +8,7 @@ bool isAnagram(string str1, string str2 ){
     }
 
     int count[26] = {0};
+    
     for(int i=0; i<str1.length(); i++){
         int idx = str1[i]-'a';
         count[idx]++;
