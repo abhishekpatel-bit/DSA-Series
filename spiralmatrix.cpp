@@ -33,7 +33,6 @@ void spiralMatrix (int mat [][4], int n, int m) {
     }
 
     cout << endl;
-     
 }
 
 int main () {
