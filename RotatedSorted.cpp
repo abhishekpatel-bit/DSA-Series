@@ -41,6 +41,7 @@ int search(int arr[], int si, int ei, int tar) {
 }
 
 int main() {
+    
     int arr[7] = {4, 5, 6, 7, 0, 1, 2};
 
     int n = 7;
