@@ -8,6 +8,7 @@ bool search(int mat[][4], int n, int m, int key){
         if (mat[i][j] == key) {
             cout << "found at cell (" << i << "," << j << ")\n";
             return true;
+            
         } else if (mat[i][j] > key) {
             //left
             j--;
