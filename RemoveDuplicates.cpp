@@ -19,6 +19,7 @@ void removeDuplicates(string str, string ans, int i, int map[26]) {
 }
 
 int main () {
+    
     string str = "appnnacollege";
     string ans = " ";
     int map[26] = {false};
