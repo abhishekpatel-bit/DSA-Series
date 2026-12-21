@@ -5,6 +5,7 @@ bool isSorted(int arr[], int n, int i) {
     if(i == n-1) {
         return true;
     }
+    
 
     if(arr[i] > arr[i+1]) {
         return false;
