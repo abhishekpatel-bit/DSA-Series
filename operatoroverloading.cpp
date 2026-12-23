@@ -2,6 +2,7 @@
 using namespace std;
 
 class Complex {
+    
 public:
     int real, imag;
 
