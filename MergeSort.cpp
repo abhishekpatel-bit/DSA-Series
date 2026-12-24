@@ -4,6 +4,7 @@ using namespace std;
 
 void merge(int arr[], int si, int mid, int ei) {
     vector<int> temp;
+    
     int i = si;
     int j = mid+1;
 
