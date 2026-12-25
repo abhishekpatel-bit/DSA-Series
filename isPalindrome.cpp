@@ -12,6 +12,7 @@ bool isPalindrome(char str[], int n){
     }
 
     cout << "valid palindrome\n";
+    
      return true; 
 }
 
