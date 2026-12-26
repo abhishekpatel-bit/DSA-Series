@@ -14,6 +14,7 @@ public:
 };
 
 class B {
+    
 public:
     void show(A obj) {
         cout << "Number = " << obj.num;
