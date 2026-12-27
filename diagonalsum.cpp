@@ -10,6 +10,7 @@ int diagonalSum(int mat [][4], int n) {
             sum += mat[i][n-i-1];
          }
     }
+    
     cout << "sum = " << sum <<endl;
     return sum;
 }
