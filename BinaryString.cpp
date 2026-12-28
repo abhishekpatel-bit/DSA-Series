@@ -11,6 +11,7 @@ void binString(int n, int lastPlace, string ans) {
     if(lastPlace != 1) {
         binString(n-1, 0, ans + '0');
         binString(n-1, 1, ans + '1');
+        
     }else {
         binString(n-1, 0, ans + '0');
     }
