@@ -9,5 +9,6 @@ int main() {
 cout << student [1] [2] <<endl;
 
 
+
 return 0;                          
 }
