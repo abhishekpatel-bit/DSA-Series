@@ -1,17 +1,26 @@
 #include<iostream>
 using namespace std;
 
-void print (int n) {
-    if(n == 0){
-        return;
+void printArr(int *arr, int n){
+    for(int i=0; i<n; i++) {
+        cout << arr[i] << ", ";
     }
-    
-    print(n-1);
-    cout<< n << " ";
+    cout << endl;
 }
-
 int main () {
-    print(7);
-    return 0;
+    int arr[] = {5, 4, 3, 9, 2};
+    int n = sizeof(arr) / sizeof(int);
 
+    int copyArr[n];
+    for(int i=0; i<n; i++) {
+        int j = n-i-1;
+        copyArr[i] = arr[j];
+    }
+
+    for(int i=0; i<n; i++) {
+        arr[i] = copyArr[i];
+    }
+
+    printArr (arr, n);
+    return 0;
 }

@@ -29,6 +29,7 @@ void trap (int *height, int n){
     }
 
     cout << "water trapped =" << waterTrapped << endl;
+    
     waterTrapped;
 }
 
