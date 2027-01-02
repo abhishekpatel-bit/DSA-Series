@@ -8,6 +8,7 @@ void printSubsets( string str, string subset) {
         cout << subset << "\n";
         return;
     }
+    
     char ch = str[0];
 
     // yes choice
